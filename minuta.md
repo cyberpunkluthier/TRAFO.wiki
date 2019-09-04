@@ -14,7 +14,7 @@ minuta do projeto da zine TRAFO
 
 **diagramação:** `marcos assis + bárbara s. de p.`
 
-**conteúdos (no forno, por pessoa):**
+### conteúdos (no forno, por pessoa):
 
 - `CH` pode escrever sobre: `retro PCs , softwares libres , arqueologia digital , tecno-arte , restauração de PCs obsoletos , multimídia , synths , demoscene, mother of all demos , etc`
 
