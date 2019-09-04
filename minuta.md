@@ -30,6 +30,9 @@ minuta do projeto da zine TRAFO
 
 - bora!!!
 
+## referências
+
+[[referências|refs]]
 
 ## contato
 
