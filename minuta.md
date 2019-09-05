@@ -22,7 +22,7 @@ minuta do projeto da zine TRAFO
 
 - `Effe` pode escrever sobre `gastronomia de resistência , autonomia alimentar , receitas , LARP e jogos de roleplay em geral (ou jogos em geral), etc` além de `poesias e músicas`
 
-- `bel aurora` pode escrever sobre `produção/captação musical DIY`, contribuir com d`esenhos e poemas`.
+- `bel aurora` pode escrever sobre `produção/captação musical DIY`, contribuir com `desenhos e poemas`.
 
 - `Bárbara S. de P.` pode escrever sobre `como é ser 1 cyborg , modificações corporais , ímã no dedo , suspensão , cenas musicais , dj-zagem , etc` além de `ilustrações` e contribuir no `projeto gráfico | diagramação`
 
